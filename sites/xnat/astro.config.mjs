@@ -211,6 +211,10 @@ export default defineConfig({
             },
             { label: 'Downloading data', slug: 'user-guides/managing-data/downloading-data' },
             {
+              label: 'Recalling archived data',
+              slug: 'user-guides/managing-data/recalling-data',
+            },
+            {
               label: 'Syncing between XNATs',
               slug: 'user-guides/managing-data/syncing-data',
             },
