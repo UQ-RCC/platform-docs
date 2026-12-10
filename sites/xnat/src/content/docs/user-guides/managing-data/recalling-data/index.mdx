@@ -1,0 +1,149 @@
+---
+title: Recalling archived data
+description: Why some scans show as Archived, and how to bring their files back to fast storage before you download or view them
+---
+
+import { Steps } from '@astrojs/starlight/components';
+
+UQ XNAT stores its archive on a filesystem that moves files to tape when they have not
+been read for a while. Nothing is deleted and nothing leaves your project: the scans stay
+listed, keep their metadata, and can still be searched. Only the file contents move.
+
+Reading a file that has moved means fetching it back from tape first. A download or a
+viewer session will do that on its own, but it will be slow while it happens. Recalling is
+how you ask for the files up front, so they are already on fast storage when you need them.
+
+## Checking where your files are
+
+Open a session. The scan table carries two extra columns, **Cache Status** and
+**Recall to cache**:
+
+![Scan table with the Cache Status and Recall to cache columns, showing one scan in each state](./cache-status-column.png)
+
+| Status | What it means | Recall button |
+|---|---|---|
+| Local | Every file is on fast storage. | Not needed |
+| Nearline | Some files are in archive storage. | Available |
+| Archived | Most files are in archive storage. | Available |
+| Recalling | A recall is already running for this scan. | Shows `Recalling...` |
+| N/A | The scan has no files to report on. | Not applicable |
+
+Hovering a status shows what is behind it: how many of the scan's files are on fast
+storage, how much of its data that is, and which formats have moved.
+
+![Hover tooltip on an Archived scan, showing 178 of its 184 files local and none of its NIfTI](./cache-status-tooltip.png)
+
+Archived does not mean the whole scan has gone to tape. In the example above six of 184
+files have moved, but they hold most of the scan's data and they are all of its NIfTI, so
+anything reading NIfTI would wait for them.
+
+:::note
+A site administrator sets both the names of these states and the point at which a scan
+tips from one into the next, so your XNAT may use different words, and draw the line in a
+different place, from what is shown here.
+:::
+
+## Recalling files
+
+Pick the smallest scope that covers what you need. A recall moves real data, and a whole
+project can be a very large amount of it.
+
+### One scan
+
+<Steps>
+
+1. Open the session and find the scan in the table.
+
+2. Select **Recall** in the **Recall to cache** column on that row.
+
+</Steps>
+
+The button is only active for scans showing Nearline or Archived. For a scan that is
+already Local there is nothing to fetch.
+
+### A whole session
+
+<Steps>
+
+1. Open the session.
+
+2. From the **Actions** menu, choose **Recall All to Cache**.
+
+   ![Recall All to Cache in the Actions menu of an imaging session](./recall-session-menu.png)
+
+3. Confirm at the prompt.
+
+</Steps>
+
+This covers every scan in the session in a single run.
+
+### A whole project
+
+<Steps>
+
+1. Open the project.
+
+2. From the **Actions** menu, choose **Recall All to Cache**.
+
+   ![Recall All to Cache in the Actions menu of a project](./recall-project-menu.png)
+
+3. Confirm at the prompt.
+
+   ![Confirmation dialog before a project-wide recall](./recall-confirm.png)
+
+</Steps>
+
+This covers every session and scan in the project.
+
+:::caution
+A project-level recall does not cover files kept at the project level itself, outside the
+sessions. Those stay where they are.
+:::
+
+## After you start a recall
+
+The recall is queued, not immediate. XNAT confirms with a banner at the top of the page,
+which says the recall has been queued and is not yet running.
+
+- On a **session**, the History table further down the page shows whether the recall ran.
+- On a **project**, it appears in Container History.
+
+Scan statuses update as the files come back, so a scan moves from Archived through to
+Local on its own. Reload the page to see the current state.
+
+![The same scan once its recall had finished, showing 184 of 184 files local](./cache-status-local-tooltip.png)
+
+That is the same scan shown earlier as Archived, after its recall finished: the six files
+that were on tape are back, and the NIfTI reads 100% local.
+
+How long this takes depends on the tape system rather than on how much data you asked
+for: your request is queued behind other work, and the tapes holding your files have to be
+loaded and wound to the right place. A small recall can still take a long time, and a
+recall that looks stalled is usually just waiting its turn. Leave it running.
+
+## If the menu item is greyed out
+
+**"You do not have permission to recall files in this project"** — recalling writes a log
+back to the session or project, so it needs Owner access. Ask one of your project's
+Owners, either to run it or to add you as an Owner. See
+[Granting access](/user-guides/using-xnat/projects/granting-access).
+
+**"No recall2cache command is configured"** — recall is not set up on this XNAT for that
+level. Contact [support](/support).
+
+## Getting help
+
+If a recall fails, or scans stay on Archived long after a recall has finished, contact
+[support](/support) with the project and session IDs.
+
+## For site administrators
+
+The status names, and the point at which a scan moves from one to the next, are set under
+**Administer → Plugin Settings → Cache Status Settings**.
+
+![Cache Status Settings, reached from Administer then Plugin Settings](./cache-status-settings.png)
+
+The threshold is where Nearline ends: anything above it reads as Archived, so the two are
+set together rather than separately. By default the decision is made on the number of files
+that are not local, but it can be made on their size instead, and on a percentage of the
+scan rather than an absolute number.
