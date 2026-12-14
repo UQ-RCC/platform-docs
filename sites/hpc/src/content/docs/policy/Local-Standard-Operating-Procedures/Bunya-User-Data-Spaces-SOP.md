@@ -1,6 +1,6 @@
-## Standard Operating Procedure (SOP)
-
-# Bunya User Data Spaces Management SOP
+---
+title: Bunya User Data Spaces Management SOP
+---
 
 ## Document Control
 
