@@ -13,6 +13,12 @@ Reading a file that has moved means fetching it back from tape first. A download
 viewer session will do that on its own, but it will be slow while it happens. Recalling is
 how you ask for the files up front, so they are already on fast storage when you need them.
 
+:::caution
+Only recall the data you need to access: recalled data displaces other data back to tape.
+Avoid recalling a whole project, particularly a large one — recall at the scan or session
+level instead.
+:::
+
 ## Checking where your files are
 
 Open a session. The scan table carries two extra columns, **Cache Status** and
@@ -45,8 +51,7 @@ different place, from what is shown here.
 
 ## Recalling files
 
-Pick the smallest scope that covers what you need. A recall moves real data, and a whole
-project can be a very large amount of it.
+Pick the smallest scope that covers what you need.
 
 ### One scan
 
@@ -93,7 +98,9 @@ This covers every scan in the session in a single run.
 
 </Steps>
 
-This covers every session and scan in the project.
+This covers every session and scan in the project. For a large project that is a great deal
+of data, and it displaces other data back to tape, so use it only when you genuinely need
+all of it.
 
 :::caution
 A project-level recall does not cover files kept at the project level itself, outside the
