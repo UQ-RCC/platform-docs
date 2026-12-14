@@ -18,15 +18,15 @@ title: Bunya User Data Spaces Management SOP
 
 ---
 
-# 1. Purpose
+## 1. Purpose
 
-## 1.1 Objective
+### 1.1 Objective
 
 This SOP defines the governance, allocation, use, management, retention, and retirement of Bunya user data spaces.
 
 The SOP establishes responsibilities for users and administrators in relation to data storage, data protection, quota management, sharing arrangements, lifecycle management, and compliance with UQ research data management requirements.
 
-### Objectives
+#### Objectives
 
 - Provide clear governance for all Bunya data spaces.
 - Ensure appropriate use of storage resources.
@@ -38,9 +38,9 @@ The SOP establishes responsibilities for users and administrators in relation to
 
 ---
 
-# 2. Scope
+## 2. Scope
 
-## 2.1 Applicability
+### 2.1 Applicability
 
 This SOP applies to:
 
@@ -52,7 +52,7 @@ This SOP applies to:
 - Approved Customer Users
 - Researchers storing data on Bunya
 
-## 2.2 Exclusions
+### 2.2 Exclusions
 
 This SOP does not:
 
@@ -64,7 +64,7 @@ This SOP does not:
 
 ---
 
-# 3. Definitions
+## 3. Definitions
 
 | Term | Definition |
 |--------|--------|
@@ -83,7 +83,7 @@ This SOP does not:
 | Open Data Space | Storage intended for openly accessible datasets |
 | Licensed Data Space | Storage intended for licensed or restricted research datasets |
 
-### Additional Definitions
+#### Additional Definitions
 
 **Quota**
 
@@ -99,29 +99,29 @@ A shared storage area allocated to multiple researchers belonging to the same re
 
 ---
 
-# 4. Principles
+## 4. Principles
 
-## 4.1 Data Ownership
+### 4.1 Data Ownership
 
 Researchers remain responsible for the data they generate, store, and process on Bunya.
 
-## 4.2 Appropriate Storage
+### 4.2 Appropriate Storage
 
 Data must be stored in the most appropriate storage location based on usage patterns, sensitivity, and collaboration requirements.
 
-## 4.3 User Responsibility
+### 4.3 User Responsibility
 
 Users are responsible for managing quotas, backups, retention requirements, and access permissions.
 
-## 4.4 Resource Stewardship
+### 4.4 Resource Stewardship
 
 Storage resources are finite and must be managed efficiently to support the broader research community.
 
 ---
 
-# 5. Roles and Responsibilities
+## 5. Roles and Responsibilities
 
-## 5.1 Bunya Users
+### 5.1 Bunya Users
 
 Users are responsible for:
 
@@ -135,7 +135,7 @@ Users are responsible for:
 
 ---
 
-## 5.2 Data Space Owners
+### 5.2 Data Space Owners
 
 Data Space Owners are responsible for:
 
@@ -148,7 +148,7 @@ Data Space Owners are responsible for:
 
 ---
 
-## 5.3 RCC Responsibilities
+### 5.3 RCC Responsibilities
 
 RCC is responsible for:
 
@@ -162,9 +162,9 @@ RCC is responsible for:
 
 ---
 
-# 6. Policy Requirements
+## 6. Policy Requirements
 
-## 6.1 General Requirements
+### 6.1 General Requirements
 
 Requirements include:
 
@@ -177,9 +177,9 @@ Requirements include:
 
 ---
 
-## 6.2 Storage Space Categories
+### 6.2 Storage Space Categories
 
-### Home Directory (/home/USER)
+#### Home Directory (/home/USER)
 
 The home directory is intended for:
 
@@ -199,7 +199,7 @@ The home directory:
 - Is not suitable for research datasets.
 - Is not suitable for identifiable or sensitive data.
 
-### Scratch User Space (/scratch/user/USER)
+#### Scratch User Space (/scratch/user/USER)
 
 The scratch user directory is intended for:
 
@@ -216,7 +216,7 @@ The scratch user directory:
 - Automatically removes files not accessed for extended periods.
 - Must not be used as long-term storage.
 
-### Scratch Group Space
+#### Scratch Group Space
 
 Group storage is intended for:
 
@@ -227,17 +227,17 @@ Group storage is intended for:
 
 Access must be governed through approved ownership arrangements.
 
-### UQ Research Data Manager Storage Record (Q Storage Record)
+#### UQ Research Data Manager Storage Record (Q Storage Record)
 
 Long-term preservation of research data should use approved institutional research data management services where appropriate.
 
 ---
 
-# 7. Procedures
+## 7. Procedures
 
-## 7.1 Storage Allocation Process
+### 7.1 Storage Allocation Process
 
-### Step 1 – Identify Storage Requirement
+#### Step 1 – Identify Storage Requirement
 
 The user determines:
 
@@ -247,7 +247,7 @@ The user determines:
 - Sensitivity classification.
 - Retention requirements.
 
-### Step 2 – Select Appropriate Data Space
+#### Step 2 – Select Appropriate Data Space
 
 Select from:
 
@@ -258,7 +258,7 @@ Select from:
 - Approved Open Data Space
 - Approved Licensed Data Space
 
-### Step 3 – Request Additional Resources
+#### Step 3 – Request Additional Resources
 
 Where required:
 
@@ -267,15 +267,15 @@ Where required:
 - Provide estimated requirements.
 - Obtain approvals where necessary.
 
-### Step 4 – Provisioning
+#### Step 4 – Provisioning
 
 RCC reviews and provisions approved storage resources.
 
 ---
 
-## 7.2 Shared Group Space Approval
+### 7.2 Shared Group Space Approval
 
-### Required Information
+#### Required Information
 
 - Group name
 - Group owner
@@ -284,7 +284,7 @@ RCC reviews and provisions approved storage resources.
 - Research purpose
 - Data classification
 
-### Assessment Criteria
+#### Assessment Criteria
 
 - Legitimate research purpose
 - Resource availability
@@ -294,7 +294,7 @@ RCC reviews and provisions approved storage resources.
 
 ---
 
-## 7.3 Ongoing Management
+### 7.3 Ongoing Management
 
 Users must:
 
@@ -314,9 +314,9 @@ which provides quota and usage information for allocated storage resources.
 
 ---
 
-# 8. Access Management
+## 8. Access Management
 
-## 8.1 Access Principles
+### 8.1 Access Principles
 
 Access must be:
 
@@ -328,7 +328,7 @@ Access must be:
 
 ---
 
-## 8.2 Access Requests
+### 8.2 Access Requests
 
 Access to shared group spaces must be approved by the relevant Owner or delegated Administrator.
 
@@ -341,7 +341,7 @@ Access requests must include:
 
 ---
 
-## 8.3 Access Reviews
+### 8.3 Access Reviews
 
 Owners should review shared access:
 
@@ -351,7 +351,7 @@ Owners should review shared access:
 
 ---
 
-## 8.4 Access Removal
+### 8.4 Access Removal
 
 Access must be removed when:
 
@@ -363,9 +363,9 @@ Access must be removed when:
 
 ---
 
-# 9. Operational Requirements
+## 9. Operational Requirements
 
-## 9.1 User Obligations
+### 9.1 User Obligations
 
 Users must:
 
@@ -378,7 +378,7 @@ Users must:
 
 ---
 
-## 9.2 Owner Obligations
+### 9.2 Owner Obligations
 
 Owners must:
 
@@ -390,7 +390,7 @@ Owners must:
 
 ---
 
-## 9.3 Administrative Controls
+### 9.3 Administrative Controls
 
 RCC may implement:
 
@@ -404,9 +404,9 @@ RCC may implement:
 
 ---
 
-# 10. Monitoring and Audit
+## 10. Monitoring and Audit
 
-## 10.1 Monitoring
+### 10.1 Monitoring
 
 RCC may monitor:
 
@@ -418,7 +418,7 @@ RCC may monitor:
 
 ---
 
-## 10.2 Audit
+### 10.2 Audit
 
 Audit activities may include:
 
@@ -430,9 +430,9 @@ Audit activities may include:
 
 ---
 
-# 11. Incident Management
+## 11. Incident Management
 
-## 11.1 Reporting
+### 11.1 Reporting
 
 Users must report:
 
@@ -444,7 +444,7 @@ Users must report:
 
 ---
 
-## 11.2 Investigation
+### 11.2 Investigation
 
 RCC may investigate:
 
@@ -456,9 +456,9 @@ RCC may investigate:
 
 ---
 
-# 12. Lifecycle Management
+## 12. Lifecycle Management
 
-## 12.1 Ongoing Review
+### 12.1 Ongoing Review
 
 Storage spaces should be reviewed regularly to ensure:
 
@@ -469,7 +469,7 @@ Storage spaces should be reviewed regularly to ensure:
 
 ---
 
-## 12.2 Changes
+### 12.2 Changes
 
 Changes requiring review include:
 
@@ -480,7 +480,7 @@ Changes requiring review include:
 
 ---
 
-## 12.3 Decommissioning
+### 12.3 Decommissioning
 
 Storage spaces may be retired when:
 
@@ -492,7 +492,7 @@ Users are responsible for relocating or archiving required data before retiremen
 
 ---
 
-# 13. Compliance
+## 13. Compliance
 
 All users and stakeholders must comply with:
 
@@ -504,7 +504,7 @@ All users and stakeholders must comply with:
 - UQ Information Security Policies
 - Applicable legal and ethical requirements
 
-### Non-Compliance
+#### Non-Compliance
 
 Failure to comply may result in:
 
@@ -517,7 +517,7 @@ Failure to comply may result in:
 
 ---
 
-# 14. Related Documents
+## 14. Related Documents
 
 - Bunya Conditions of Access
 - Responsible User Conduct SOP
@@ -529,7 +529,7 @@ Failure to comply may result in:
 
 ---
 
-# 15. Revision History
+## 15. Revision History
 
 | Version | Date | Description | Authorising Body |
 |-----------|-----------|-----------|-----------|
@@ -537,7 +537,7 @@ Failure to comply may result in:
 
 ---
 
-# 16. RACI Definitions
+## 16. RACI Definitions
 
 | Code | Definition |
 |------|------------|
@@ -549,7 +549,7 @@ Failure to comply may result in:
 
 ---
 
-# 17. RACI Matrix
+## 17. RACI Matrix
 
 | Activity / Decision | Data Space Owner | Administrator | User | RCC |
 |---------------------|------------------|--------------|------|-----|
@@ -566,7 +566,7 @@ Failure to comply may result in:
 
 ---
 
-# Appendix A – Storage Selection Guide
+## Appendix A – Storage Selection Guide
 
 | Storage Location | Suitable Use |
 |------------------|--------------|
@@ -579,7 +579,7 @@ Failure to comply may result in:
 
 ---
 
-# Appendix B – Data Space Lifecycle
+## Appendix B – Data Space Lifecycle
 
 1. Identify Requirement
 2. Select Storage Type
