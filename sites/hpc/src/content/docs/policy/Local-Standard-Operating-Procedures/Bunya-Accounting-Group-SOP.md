@@ -1,6 +1,6 @@
-## Standard Operating Procedure (SOP)
-
-# Bunya Slurm Accounting Group Management SOP
+---
+title: Bunya Slurm Accounting Group Management SOP
+---
 
 ## Document Control
 
