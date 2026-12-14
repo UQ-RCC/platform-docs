@@ -18,15 +18,15 @@ title: Bunya Slurm Accounting Group Management SOP
 
 ---
 
-# 1. Purpose
+## 1. Purpose
 
-## 1.1 Objective
+### 1.1 Objective
 
 This SOP defines the governance, creation, administration, review, and retirement of Bunya Slurm Accounting Groups within The University of Queensland (UQ) Research Computing Centre (RCC) High Performance Computing (HPC) environment.
 
 Slurm Accounting Groups provide the operational mechanism for tracking, reporting, and managing the consumption of Bunya HPC resources by research groups, organisational units, centres, institutes, and approved external organisations.
 
-### Objectives
+#### Objectives
 
 - Ensure appropriate governance of Bunya resource usage.
 - Establish clear accountability for HPC resource consumption.
@@ -37,9 +37,9 @@ Slurm Accounting Groups provide the operational mechanism for tracking, reportin
 
 ---
 
-# 2. Scope
+## 2. Scope
 
-## 2.1 Applicability
+### 2.1 Applicability
 
 This SOP applies to:
 
@@ -53,7 +53,7 @@ This SOP applies to:
 - Approved Customer Organisations
 - RCC Operational Staff
 
-## 2.2 Exclusions
+### 2.2 Exclusions
 
 This SOP does not:
 
@@ -66,7 +66,7 @@ This SOP does not:
 
 ---
 
-# 3. Definitions
+## 3. Definitions
 
 | Term | Definition |
 |--------|--------|
@@ -83,7 +83,7 @@ This SOP does not:
 | Approved Customer | Organisation approved by UQ to access Bunya services |
 | HPC | High Performance Computing |
 
-### Additional Definitions
+#### Additional Definitions
 
 **Membership Endorsement**
 
@@ -95,29 +95,29 @@ Any compute, storage, scheduling, software, or infrastructure usage attributable
 
 ---
 
-# 4. Principles
+## 4. Principles
 
-## 4.1 Accountability
+### 4.1 Accountability
 
 Every Bunya user must belong to an approved Slurm Accounting Group.
 
-## 4.2 Legitimate Research Use
+### 4.2 Legitimate Research Use
 
 Slurm Accounting Groups may only be used to support legitimate research, training, and approved institutional activities.
 
-## 4.3 Responsible Stewardship
+### 4.3 Responsible Stewardship
 
 Slurm Accounting Group Owners are accountable for ensuring resources allocated under their group are used appropriately.
 
-## 4.4 Auditable Operations
+### 4.4 Auditable Operations
 
 All Slurm Accounting Group activities must be traceable, reviewable, and auditable by RCC.
 
 ---
 
-# 5. Roles and Responsibilities
+## 5. Roles and Responsibilities
 
-## 5.1 Slurm Accounting Group Owner
+### 5.1 Slurm Accounting Group Owner
 
 Slurm Accounting Group Owners are responsible for:
 
@@ -130,7 +130,7 @@ Slurm Accounting Group Owners are responsible for:
 - Appointing Administrators where appropriate.
 - Ensuring compliance with RCC policies.
 
-### Eligibility Requirements
+#### Eligibility Requirements
 
 Slurm Accounting Group Owners must:
 
@@ -151,7 +151,7 @@ Postdoctoral researchers are generally not eligible.
 
 ---
 
-## 5.2 Slurm Accounting Group Administrator
+### 5.2 Slurm Accounting Group Administrator
 
 Slurm Accounting Group Administrators are responsible for:
 
@@ -163,7 +163,7 @@ Slurm Accounting Group Administrators are responsible for:
 
 ---
 
-## 5.3 Bunya Users
+### 5.3 Bunya Users
 
 Users are responsible for:
 
@@ -173,7 +173,7 @@ Users are responsible for:
 
 ---
 
-## 5.4 RCC Responsibilities
+### 5.4 RCC Responsibilities
 
 RCC is responsible for:
 
@@ -188,9 +188,9 @@ RCC is responsible for:
 
 ---
 
-# 6. Policy Requirements
+## 6. Policy Requirements
 
-## 6.1 General Requirements
+### 6.1 General Requirements
 
 Requirements include:
 
@@ -202,7 +202,7 @@ Requirements include:
 
 ---
 
-## 6.2 Slurm Accounting Group Design Requirements
+### 6.2 Slurm Accounting Group Design Requirements
 
 Slurm Accounting Groups should:
 
@@ -210,7 +210,7 @@ Slurm Accounting Groups should:
 - Support reporting requirements.
 - Support multiple researchers where practical.
 
-### Preferred Structures
+#### Preferred Structures
 
 Examples include:
 
@@ -220,7 +220,7 @@ Examples include:
 - Research Themes
 - Research Schemes
 
-### Restrictions
+#### Restrictions
 
 Slurm Accounting Groups should not normally be created:
 
@@ -233,11 +233,11 @@ RCC may encourage consolidation where group size is insufficient.
 
 ---
 
-# 7. Procedures
+## 7. Procedures
 
-## 7.1 Slurm Accounting Group Creation
+### 7.1 Slurm Accounting Group Creation
 
-### Step 1 – Request Submission
+#### Step 1 – Request Submission
 
 A request is submitted to RCC including:
 
@@ -247,7 +247,7 @@ A request is submitted to RCC including:
 - Proposed Owner
 - Expected Membership
 
-### Step 2 – Eligibility Assessment
+#### Step 2 – Eligibility Assessment
 
 RCC assesses:
 
@@ -257,11 +257,11 @@ RCC assesses:
 - Reporting requirements
 - Proposed Owner has Management Portal Account
 
-### Step 3 – Approval
+#### Step 3 – Approval
 
 RCC approves or rejects the request.
 
-### Step 4 – Provisioning
+#### Step 4 – Provisioning
 
 RCC creates:
 
@@ -269,15 +269,15 @@ RCC creates:
 - Associated Accounting String
 - Management Portal records
 
-### Step 5 – Owner Registration
+#### Step 5 – Owner Registration
 
 Owners are granted access to the Slurm Accounting Group in the Management Portal.
 
 ---
 
-## 7.2 Membership Management
+### 7.2 Membership Management
 
-### Adding Users
+#### Adding Users
 
 Owners and Administrators may:
 
@@ -292,11 +292,11 @@ Adding a user confirms the Owner or Administrator:
 - Supports the user's research access requirements.
 - Accepts responsibility for that user's resource utilisation.
 
-### User Synchronisation
+#### User Synchronisation
 
 Membership changes may take up to one hour before becoming available in Slurm.
 
-### Removing Users
+#### Removing Users
 
 Users must be removed when:
 
@@ -308,7 +308,7 @@ Users must be removed when:
 
 ---
 
-## 7.3 Slurm Accounting String Usage
+### 7.3 Slurm Accounting String Usage
 
 Every Slurm job submitted on Bunya must specify an approved Slurm Accounting String.
 
@@ -332,9 +332,9 @@ a_
 
 ---
 
-# 8. Access Management
+## 8. Access Management
 
-## 8.1 Access Principles
+### 8.1 Access Principles
 
 Access must be:
 
@@ -344,7 +344,7 @@ Access must be:
 - Controlled
 - Auditable
 
-## 8.2 Owner Access
+### 8.2 Owner Access
 
 Owners require:
 
@@ -353,11 +353,11 @@ Owners require:
 
 Failure to activate or maintain portal access may result in administrative review.
 
-## 8.3 Access Reviews
+### 8.3 Access Reviews
 
 Owners should review memberships at least annually and when material organisational changes occur.
 
-## 8.4 Access Removal
+### 8.4 Access Removal
 
 RCC may remove or suspend access where:
 
@@ -368,9 +368,9 @@ RCC may remove or suspend access where:
 
 ---
 
-# 9. Operational Requirements
+## 9. Operational Requirements
 
-## 9.1 User Obligations
+### 9.1 User Obligations
 
 Users must:
 
@@ -379,7 +379,7 @@ Users must:
 - Follow UQ and RCC policies.
 - Follow Bunya Conditions of Access.
 
-## 9.2 Owner Obligations
+### 9.2 Owner Obligations
 
 Owners must:
 
@@ -389,7 +389,7 @@ Owners must:
 - Respond to RCC requests.
 - Ensure accountability for resource consumption.
 
-## 9.3 Administrative Controls
+### 9.3 Administrative Controls
 
 RCC may implement:
 
@@ -401,9 +401,9 @@ RCC may implement:
 
 ---
 
-# 10. Monitoring and Audit
+## 10. Monitoring and Audit
 
-## 10.1 Monitoring
+### 10.1 Monitoring
 
 RCC may monitor:
 
@@ -412,7 +412,7 @@ RCC may monitor:
 - Job accounting data.
 - Policy compliance.
 
-## 10.2 Audit
+### 10.2 Audit
 
 Audits may assess:
 
@@ -424,9 +424,9 @@ Audits may assess:
 
 ---
 
-# 11. Incident Management
+## 11. Incident Management
 
-## 11.1 Reporting
+### 11.1 Reporting
 
 Users and Owners must report:
 
@@ -435,7 +435,7 @@ Users and Owners must report:
 - Governance concerns.
 - Security incidents.
 
-## 11.2 Investigation
+### 11.2 Investigation
 
 RCC may investigate:
 
@@ -446,13 +446,13 @@ RCC may investigate:
 
 ---
 
-# 12. Lifecycle Management
+## 12. Lifecycle Management
 
-## 12.1 Periodic Review
+### 12.1 Periodic Review
 
 Accounting Groups may be reviewed periodically by RCC.
 
-## 12.2 Changes
+### 12.2 Changes
 
 Changes requiring review include:
 
@@ -461,7 +461,7 @@ Changes requiring review include:
 - Significant membership growth or decline
 - Research program changes.
 
-## 12.3 Retirement
+### 12.3 Retirement
 
 Groups may be retired when:
 
@@ -472,7 +472,7 @@ Groups may be retired when:
 
 ---
 
-# 13. Compliance
+## 13. Compliance
 
 All stakeholders must comply with:
 
@@ -483,7 +483,7 @@ All stakeholders must comply with:
 - Information Security Requirements
 - Research Governance Requirements
 
-### Non-Compliance
+#### Non-Compliance
 
 May result in:
 
@@ -495,7 +495,7 @@ May result in:
 
 ---
 
-# 14. Related Documents
+## 14. Related Documents
 
 - Bunya Conditions of Access
 - UQ Conditions of Access to RCC Infrastructure
@@ -505,7 +505,7 @@ May result in:
 
 ---
 
-# 15. Revision History
+## 15. Revision History
 
 | Version | Date | Description | Authorising Body |
 |-----------|-----------|-----------|-----------|
@@ -513,7 +513,7 @@ May result in:
 
 ---
 
-# 16. RACI Definitions
+## 16. RACI Definitions
 
 | Code | Definition |
 |------|------------|
@@ -525,7 +525,7 @@ May result in:
 
 ---
 
-# 17. RACI Matrix
+## 17. RACI Matrix
 
 | Activity / Decision | Group Owner | Group Administrator | User | RCC |
 |---------------------|-------------|---------------------|------|-----|
@@ -543,7 +543,7 @@ May result in:
 
 ---
 
-# Appendix A – Supporting Information
+## Appendix A – Supporting Information
 
 Bunya Slurm Accounting Groups provide the foundation for tracking, reporting, governance, and accountability of HPC resource consumption.
 
@@ -551,7 +551,7 @@ Membership endorsement represents acceptance of responsibility for resource cons
 
 ---
 
-# Appendix B – Process Flow
+## Appendix B – Process Flow
 
 1. Request Slurm Accounting Group
 2. RCC Assessment
