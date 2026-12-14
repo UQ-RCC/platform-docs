@@ -16,18 +16,18 @@ All users agree to the [UQ Conditions of Access to RCC Infrastructure](../condit
 
 ## Bunya Accounting Group Operational Procedure
 
-Accounting groups, ownership, responsibilities and administration are outlined in the [Bunya Accounting Group Operational Procedure](../local-standard-operating-procedures/bunya-accounting-group-operational-procedure).
+Accounting groups, ownership, responsibilities and administration are outlined in the [Bunya Accounting Group Standard Operational Procedure](../local-standard-operating-procedures/bunya-accounting-group-sop).
 
 Instructions how to administer accounting groups and accounting strings can be found [here](../../guides/slurm/accounting-group-admin).
 
 
-## Bunya User Account Operational Procedure
+## Responsible Bunya User Conduct
 
-User access to Bunya is outlined [here](../local-standard-operating-procedures/bunya-user-operational-procedure).
+The conduct and responsibilities of Bunya users are outlined [here](../local-standard-operating-procedures/bunya-responsible-user-contact-sop).
 
-## Bunya User Data Spaces Operational Procedure
+## Bunya User Data Spaces Standard Operational Procedure
 
-Spaces for user data on Bunya, such as `/home` and `/scratch` governed by the [Bunya User Data Spaces Operational Procedure](../local-standard-operating-procedures/bunya-user-data-spaces-operational-procedure) and the [UQ Research Data Management Policy](https://policies.uq.edu.au/document/view-current.php?id=120) and [UQ Research Data Management Procedure](https://policies.uq.edu.au/document/view-current.php?id=476&version=1).
+Spaces for user data on Bunya, such as `/home` and `/scratch` governed by the [Bunya User Data Spaces Standard Operational Procedure](../local-standard-operating-procedures/bunya-user-data-spaces-sop) and the [UQ Research Data Management Policy](https://policies.uq.edu.au/document/view-current.php?id=120) and [UQ Research Data Management Procedure](https://policies.uq.edu.au/document/view-current.php?id=476&version=1).
 
 ## Violation of above operational procedures
 
