@@ -8,14 +8,14 @@ Globus is ...
 
 ## What are the limitations and risks ?
 
-The UQ Globus endpoint now supports encrypted data transfers; All data transfers into and out of the UQ Globus collection "UQ Research Data Storage" are now encrypted by default.
+The UQ Globus endpoint now supports encrypted data transfers; All data transfers into and out of the UQ Globus collection *UQ Research Data Storage* are now encrypted by default.
 
 Files that are transferred using Globus services are never sent to Globus infrastructure, they are transferred directly between the source and destination file systems. However, metadata about the files being transferred is accessible by Globus, such as filename and file size, for monitoring and reporting purposes. For example, to generate Globus notification emails when a transfer has completed.
 
 
-## How to get an RDM "Q" storage allocation connected to UQ Globus Service ?
+## How to get an UQRDM "Q" storage record connected to UQ Globus Service ?
 
-There is a process we will walk you through. Please email rcc-support@uq.edu.au to have your Q storage allocation connected to Globus. Note that you must be the owner of the RDM storage collection record that contains the "Q" data storage allocation. 
+There is a process we will walk you through. Please email rcc-support@uq.edu.au to have your UQRDM Q storage record connected to Globus. Note that you must be the owner of the UQRDM research record that contains the "Q" storage record. 
 
 ## Basic Globus Usage
 
@@ -29,9 +29,9 @@ It also allows you to download files to your local computer (or a network drive 
 
 Anyone with a AAF, ORCID, GitHub or Google account credential can apply for access to an endpoint. Most Australian higher education sector people should use their AAF credential.
 
-We will do that automatically as part of the process of connecting your RDM collection to the Globus endpoint. 
+We will do that automatically as part of the process of connecting your UQRDM Q storage record to the Globus endpoint. 
 
-If you are connecting to globus to pull data from a collaborator's Globus endpoint to your local machine, and you won't have your RDM storage allocation connected directly to Globus, then you will need to be manually registered to access the Globus endpoint. Again, an email to rcc-support@uq.edu.au will sort that out.
+If you are connecting to globus to pull data from a collaborator's Globus endpoint to your local machine, and you won't have your UQRDM Q storage record connected directly to Globus, then you will need to be manually registered to access the Globus endpoint. Again, an email to rcc-support@uq.edu.au will sort that out.
 
 ### Getting at the UQ endpoint
 
@@ -60,14 +60,14 @@ Globus uses the term Collection for a group of folders containing data that may 
 
 On the UQ endpoint you need to 
 
-* click on COLLECTIONS (you see a list that includes "UQ Research Data Storage" and you should be subscribed to that Globus Collection if you requested your RDM storage allocation be connected.)
+* click on COLLECTIONS (you see a list that includes *UQ Research Data Storage* and you should be subscribed to that Globus Collection if you requested your UQRDM Q storage record be connected.)
 * click on the ">" link which will show "collection details"
 * click on the "Open in File Manager" button  </br>
 
 Alternatively, you can 
 * click on the FILE MANAGER icon in the left panel 
 * type *UQ Research Data Storage* into the Collection field and press Enter,
-* the list of all available Globus connected UQ RDM Q type storage allocations should be presented,
+* the list of all available Globus connected UQRDM Q storage records should be presented,
 * select the click on the folder that belongs to you from the long list
  
 And another option is to enter the collection and your folder directly
@@ -81,7 +81,7 @@ And another option is to enter the collection and your folder directly
 There are a few things we've noticed that can go wrong in your Globus session.
 
 * Too soon, maybe? </br>
-There is a process that is only run once periodically, that is required before an RDM Storage Allocation becomes accessible in Globus File Manager (even if it is visible in the list of collections)
+There is a process that is only run once periodically, that is required before an UQRDM Q storage record becomes accessible in Globus File Manager (even if it is visible in the list of collections)
 
 * Queries timing out ?</br>
 You may get an error about operation timing out.</br>
