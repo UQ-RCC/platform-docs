@@ -9,8 +9,7 @@ title: "List of datasets"
 To save on disk space, and reduce duplication of effort, a growing number of datasets are being made available.
 They are being provided centrally in the Bunya scratch filesystem.
 
-For more information, please refer to these documents
-- [Operational Procedures](../../../policy/local-standard-operating-procedures/bunya-user-data-spaces-operational-procedure/#scratchopendata)
+For more information, please refer to this document
 - [User Data Guide](../bunya-userdata-guide/#scratchopendata)
 
 Most are freely available to use. Some require agreement to license conditions.
