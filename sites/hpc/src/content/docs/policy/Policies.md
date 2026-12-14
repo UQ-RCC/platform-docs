@@ -23,7 +23,7 @@ Instructions how to administer accounting groups and accounting strings can be f
 
 ## Responsible Bunya User Conduct
 
-The conduct and responsibilities of Bunya users are outlined [here](../local-standard-operating-procedures/bunya-responsible-user-contact-sop).
+The conduct and responsibilities of Bunya users are outlined [here](../local-standard-operating-procedures/bunya-responsible-user-conduct-sop).
 
 ## Bunya User Data Spaces Standard Operational Procedure
 
