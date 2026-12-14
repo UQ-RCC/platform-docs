@@ -4,7 +4,9 @@ title: "The Globus Basics"
 
 ## What is Globus ?
 
-Globus is ...
+​Globus is research cyberinfrastructure, developed and operated as a not-for-profit service by the University of Chicago. 
+
+https://www.globus.org/
 
 ## What are the limitations and risks ?
 
