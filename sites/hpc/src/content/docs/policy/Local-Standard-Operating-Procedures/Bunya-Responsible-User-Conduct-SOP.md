@@ -1,6 +1,6 @@
-## Standard Operating Procedure (SOP)
-
-# Responsible Bunya User Conduct SOP
+---
+title: Responsible Bunya User Conduct SOP
+---
 
 ## Document Control
 
