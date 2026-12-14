@@ -18,15 +18,15 @@ title: Responsible Bunya User Conduct SOP
 
 ---
 
-# 1. Purpose
+## 1. Purpose
 
-## 1.1 Objective
+### 1.1 Objective
 
 This SOP establishes the standards of behaviour, responsibilities, and operational expectations for all users of the Bunya High Performance Computing (HPC) environment.
 
 The purpose of this SOP is to ensure that Bunya resources are used responsibly, ethically, securely, efficiently, and in a manner consistent with University of Queensland policies, research integrity requirements, information security obligations, and RCC operational procedures.
 
-### Objectives
+#### Objectives
 
 - Promote responsible and professional conduct.
 - Protect shared HPC resources.
@@ -39,9 +39,9 @@ The purpose of this SOP is to ensure that Bunya resources are used responsibly, 
 
 ---
 
-# 2. Scope
+## 2. Scope
 
-## 2.1 Applicability
+### 2.1 Applicability
 
 This SOP applies to:
 
@@ -55,7 +55,7 @@ This SOP applies to:
 - Accounting Group Owners.
 - Accounting Group Administrators.
 
-## 2.2 Exclusions
+### 2.2 Exclusions
 
 This SOP does not replace:
 
@@ -68,7 +68,7 @@ This SOP does not replace:
 
 ---
 
-# 3. Definitions
+## 3. Definitions
 
 | Term | Definition |
 |--------|--------|
@@ -85,9 +85,9 @@ This SOP does not replace:
 
 ---
 
-# 4. Guiding Principles
+## 4. Guiding Principles
 
-## 4.1 Respect for Shared Resources
+### 4.1 Respect for Shared Resources
 
 Bunya is a shared institutional resource.
 
@@ -95,27 +95,27 @@ Users must operate in a manner that considers the needs of other users and the o
 
 ---
 
-## 4.2 Research Integrity
+### 4.2 Research Integrity
 
 Users must undertake all activities in accordance with accepted standards of research integrity, ethics, and professional conduct.
 
 ---
 
-## 4.3 Security by Design
+### 4.3 Security by Design
 
 Users must actively contribute to the security of the Bunya environment by following approved security practices.
 
 ---
 
-## 4.4 Accountability
+### 4.4 Accountability
 
 Users are accountable for all activities performed using their credentials, accounts, storage allocations, and computational resources.
 
 ---
 
-# 5. Expected Standards of Conduct
+## 5. Expected Standards of Conduct
 
-## 5.1 Professional Behaviour
+### 5.1 Professional Behaviour
 
 Users must:
 
@@ -127,7 +127,7 @@ Users must:
 
 ---
 
-## 5.2 Ethical Use
+### 5.2 Ethical Use
 
 Users must:
 
@@ -139,7 +139,7 @@ Users must:
 
 ---
 
-## 5.3 Fair Use Principles
+### 5.3 Fair Use Principles
 
 Users must:
 
@@ -151,9 +151,9 @@ Users must:
 
 ---
 
-# 6. Acceptable Use Requirements
+## 6. Acceptable Use Requirements
 
-## 6.1 Permitted Activities
+### 6.1 Permitted Activities
 
 Permitted activities include:
 
@@ -168,7 +168,7 @@ Permitted activities include:
 
 ---
 
-## 6.2 Prohibited Activities
+### 6.2 Prohibited Activities
 
 Users must not:
 
@@ -196,7 +196,7 @@ must not use the system for activities that do not relate to UQ or the sponserin
 
 ---
 
-## 6.3 Account Usage
+### 6.3 Account Usage
 
 Each user account is issued to a single individual.
 
@@ -211,9 +211,9 @@ All activities undertaken using an account remain the responsibility of the acco
 
 ---
 
-# 7. Resource Consumption Responsibilities
+## 7. Resource Consumption Responsibilities
 
-## 7.1 Job Submission
+### 7.1 Job Submission
 
 Users must:
 
@@ -226,7 +226,7 @@ Users must:
 
 ---
 
-## 7.2 Resource Efficiency
+### 7.2 Resource Efficiency
 
 Users should:
 
@@ -238,7 +238,7 @@ Users should:
 
 ---
 
-## 7.3 Accounting Compliance
+### 7.3 Accounting Compliance
 
 Users must submit jobs using a valid accounting string associated with their approved accounting group.
 
@@ -246,9 +246,9 @@ Accounting groups provide accountability and reporting for consumption of HPC re
 
 ---
 
-# 8. Data Management Responsibilities
+## 8. Data Management Responsibilities
 
-## 8.1 Data Stewardship
+### 8.1 Data Stewardship
 
 Users are responsible for:
 
@@ -259,7 +259,7 @@ Users are responsible for:
 
 ---
 
-## 8.2 Storage Responsibilities
+### 8.2 Storage Responsibilities
 
 Users must:
 
@@ -270,7 +270,7 @@ Users must:
 
 ---
 
-## 8.3 Backups
+### 8.3 Backups
 
 Users are responsible for ensuring important data is backed up appropriately.
 
@@ -278,15 +278,15 @@ Users must understand that several Bunya storage locations are not backed up and
 
 ---
 
-## 8.4 Sensitive Information
+### 8.4 Sensitive Information
 
 Users must not store sensitive, confidential, regulated, or identifiable data in storage locations that are not approved for such information.
 
 ---
 
-# 9. Security Responsibilities
+## 9. Security Responsibilities
 
-## 9.1 Credential Management
+### 9.1 Credential Management
 
 Users must:
 
@@ -297,7 +297,7 @@ Users must:
 
 ---
 
-## 9.2 Device Security
+### 9.2 Device Security
 
 Users connecting to Bunya should:
 
@@ -308,7 +308,7 @@ Users connecting to Bunya should:
 
 ---
 
-## 9.3 Reporting Security Concerns
+### 9.3 Reporting Security Concerns
 
 Users must promptly report:
 
@@ -320,9 +320,9 @@ Users must promptly report:
 
 ---
 
-# 10. Collaboration and Shared Environments
+## 10. Collaboration and Shared Environments
 
-## 10.1 Shared Group Spaces
+### 10.1 Shared Group Spaces
 
 Users must:
 
@@ -332,13 +332,13 @@ Users must:
 
 ---
 
-## 10.2 Access Requests
+### 10.2 Access Requests
 
 Users should only request access where there is a legitimate research requirement.
 
 ---
 
-## 10.3 Respect for Other Users
+### 10.3 Respect for Other Users
 
 Users must not:
 
@@ -349,9 +349,9 @@ Users must not:
 
 ---
 
-# 11. Communications and Support
+## 11. Communications and Support
 
-## 11.1 User Responsibilities
+### 11.1 User Responsibilities
 
 Users should:
 
@@ -362,7 +362,7 @@ Users should:
 
 ---
 
-## 11.2 Seeking Assistance
+### 11.2 Seeking Assistance
 
 Users should contact RCC support when:
 
@@ -373,9 +373,9 @@ Users should contact RCC support when:
 
 ---
 
-# 12. Monitoring and Compliance
+## 12. Monitoring and Compliance
 
-## 12.1 Monitoring
+### 12.1 Monitoring
 
 RCC may monitor:
 
@@ -389,7 +389,7 @@ Monitoring activities are performed to maintain security, service quality, and o
 
 ---
 
-## 12.2 Audits
+### 12.2 Audits
 
 RCC may perform audits relating to:
 
@@ -403,9 +403,9 @@ Users must cooperate with legitimate audit activities.
 
 ---
 
-# 13. Incident Management
+## 13. Incident Management
 
-## 13.1 Reporting Requirements
+### 13.1 Reporting Requirements
 
 Users must report:
 
@@ -419,7 +419,7 @@ The above incidents are required to be reported within 24 hours of the user beco
 
 ---
 
-## 13.2 Investigation Process
+### 13.2 Investigation Process
 
 RCC may investigate:
 
@@ -431,7 +431,7 @@ RCC may investigate:
 
 ---
 
-# 14. Non-Compliance
+## 14. Non-Compliance
 
 Examples of non-compliance include:
 
@@ -442,7 +442,7 @@ Examples of non-compliance include:
 - Repeated inefficient resource usage.
 - Failure to comply with security requirements.
 
-## 14.1 Potential Outcomes
+### 14.1 Potential Outcomes
 
 RCC may implement:
 
@@ -455,7 +455,7 @@ RCC may implement:
 
 ---
 
-# 15. Related Documents
+## 15. Related Documents
 
 - Bunya Accounting Group Management SOP
 - Bunya User Data Spaces Management SOP
@@ -468,7 +468,7 @@ RCC may implement:
 
 ---
 
-# 16. Revision History
+## 16. Revision History
 
 | Version | Date | Description | Authorising Body |
 |-----------|-----------|-----------|-----------|
@@ -476,7 +476,7 @@ RCC may implement:
 
 ---
 
-# 17. RACI Definitions
+## 17. RACI Definitions
 
 | Code | Definition |
 |------|------------|
@@ -488,7 +488,7 @@ RCC may implement:
 
 ---
 
-# 18. RACI Matrix
+## 18. RACI Matrix
 
 | Activity | User | Accounting Group Owner | RCC |
 |-----------|------|-----------------------|-----|
@@ -505,7 +505,7 @@ RCC may implement:
 
 ---
 
-# Appendix A – Responsible User Checklist
+## Appendix A – Responsible User Checklist
 
 Before submitting work to Bunya, users should confirm:
 
@@ -527,7 +527,7 @@ Before submitting work to Bunya, users should confirm:
 
 ---
 
-# Appendix B – User Conduct Principles
+## Appendix B – User Conduct Principles
 
 1. Be Responsible.
 2. Be Respectful.
