@@ -2,20 +2,16 @@
 title: "The Globus Basics"
 ---
 
-
-:::note
-
-This page is still under construction. Last updated 20260331
-:::
-
 ## What is Globus ?
 
 Globus is ...
 
 ## What are the limitations and risks ?
 
-Currently, our UQ Globus endpoint does not support encrypted transfers. UQ RCC are addressing this.
-All data transferred into/out of UQ Globus endpoint is *NOT* encrypted.
+The UQ Globus endpoint now supports encrypted data transfers; All data transfers into and out of the UQ Globus collection "UQ Research Data Storage" are now encrypted by default.
+
+Files that are transferred using Globus services are never sent to Globus infrastructure, they are transferred directly between the source and destination file systems. However, metadata about the files being transferred is accessible by Globus, such as filename and file size, for monitoring and reporting purposes. For example, to generate Globus notification emails when a transfer has completed.
+
 
 ## How to get an RDM "Q" storage allocation connected to UQ Globus Service ?
 
@@ -64,19 +60,19 @@ Globus uses the term Collection for a group of folders containing data that may 
 
 On the UQ endpoint you need to 
 
-* click on COLLECTIONS (you see a list that includes "QRIScloud Data" and you should be subscribed to that Globus Collection if you requested your RDM storage allocation be connected.)
+* click on COLLECTIONS (you see a list that includes "UQ Research Data Storage" and you should be subscribed to that Globus Collection if you requested your RDM storage allocation be connected.)
 * click on the ">" link which will show "collection details"
 * click on the "Open in File Manager" button  </br>
 
 Alternatively, you can 
 * click on the FILE MANAGER icon in the left panel 
-* type QRIScloud Data into the Collection field and press Enter,
+* type *UQ Research Data Storage* into the Collection field and press Enter,
 * the list of all available Globus connected UQ RDM Q type storage allocations should be presented,
 * select the click on the folder that belongs to you from the long list
  
 And another option is to enter the collection and your folder directly
 * click on the FILE MANAGER icon in the left panel, 
-* type QRIScloud Data into the Collection field,
+* type *UQ Research Data Storage* into the Collection field,
 * type /Q1234/ into the Path field and press Enter.
 
 
