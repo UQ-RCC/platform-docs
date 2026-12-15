@@ -15,6 +15,23 @@ export default defineConfig({
         SocialIcons: './src/components/NavLinks.astro',
         ThemeSelect: '../../shared/components/ThemeSelect.astro',
       },
+      sidebar: [
+        { label: 'Overview', slug: 'overview' },
+        { label: 'REDCap updates', slug: 'redcap-updates' },
+
+        { label: 'Guides', items: [
+//
+          { label: 'Getting Started', items: [
+            { label: 'Access Eligibility',     slug: 'guides/getting-started/new-account'},
+            { label: 'Project Planning',       slug: 'guides/getting-started/project-planning'},
+            { label: 'Data Management Plan',   slug: 'guides/getting-started/data-management-plan'},
+            { label: 'Creating User Accounts', slug: 'guides/getting-started/creating-user-accounts'}
+          ]}
+        ]}
+
+
+
+      ]
     }),
   ],
 });
